@@ -1,0 +1,8 @@
+{
+  "meal_limit": 30,
+  "client_meal_limit": 80,
+  "accommodation_limit_per_night": 120,
+  "purchase_limit": 200,
+  "night_starts_at": 22,
+  "night_ends_at": 6
+}

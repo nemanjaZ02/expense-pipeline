@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Alcohol is not reimbursed and the receipt contains: Draft beer 0.5 l, Plum brandy 0.03 l."
+2,software,480.00,MANUAL_REVIEW,Invoice for an annual software development tool license. The total of 480.00 EUR is over the 200 EUR limit. Check that it was needed and agreed in advance.
+3,accommodation,110.00,APPROVED,"One night accommodation at Hotel Centar Lux. The room costs 110.00 EUR per night, within the 120 EUR limit."
+4,meal,60.00,APPROVED,"Lunch with client including fish, salad, and water. The meal costs 60.00 EUR, within the 80 EUR limit."
+5,services,150.00,APPROVED,Conference room rental for a client presentation. The purchase is within the 200 EUR limit.
+6,meal,25.00,APPROVED,"Lunch consisting of vegetable pasta, Greek salad, and lemonade. The meal costs 25.00 EUR, within the 30 EUR limit."
+7,software,80.00,APPROVED,A project management software license was purchased. The purchase is within the 200 EUR limit.
+8,meal,18.00,MANUAL_REVIEW,Document 33311/2026 from Kod Lale Restaurant is also attached to claim 23. Check which claim is valid and make sure it is paid only once.
+9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, which is over the 80 EUR limit for a meal with a client."
+10,equipment,90.00,REJECTED,"Personal expenses are not reimbursed and the receipt contains: Video game, sports simulation. The document also does not match the claim description."
+11,services,60.00,MANUAL_REVIEW,The business purpose is not clear from the claim or the document. Check what was bought and why it was needed for work.
+12,equipment,200.00,APPROVED,Purchased a mechanical keyboard and a wireless mouse. The purchase is within the 200 EUR limit.
+13,transport,10.00,MANUAL_REVIEW,The claim is for 30.00 EUR but the document shows 10.00 EUR. Check with the employee which amount is correct.
+14,software,49.00,APPROVED,Purchased a single seat icon pack license. The purchase is within the 200 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. Check that the original purchase was reimbursed and that the refund is deducted.
+16,accommodation,115.00,APPROVED,"Accommodation for one night in Vienna. The room costs 115.00 EUR per night, within the 120 EUR limit."
+17,accommodation,140.00,APPROVED,"Hotel accommodation, dinner, and parking during a business trip. The room costs 110.00 EUR per night, within the 120 EUR limit."
+18,equipment,450.00,MANUAL_REVIEW,Purchased a 14-inch laptop with 16 GB RAM and 512 GB SSD. The total of 450.00 EUR is over the 200 EUR limit. Check that it was needed and agreed in advance.
+19,meal,24.80,APPROVED,"Lunch with client including pasta and still water. The meal costs 24.80 EUR, within the 80 EUR limit."
+20,transport,14.00,APPROVED,Taxi ride between Futoski put and Narodnog fronta. The ride has a business purpose.
+21,services,40.00,MANUAL_REVIEW,Document 32782/2026 from Print Studio Plus is also attached to claim 25. Check which claim is valid and make sure it is paid only once.
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night, which is over the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,Document 33311/2026 from Kod Lale Restaurant is also attached to claim 8. Check which claim is valid and make sure it is paid only once.
+24,transport,9.00,APPROVED,Airport bus ticket from the airport to the city centre. Public transport is always approved.
+25,services,40.00,MANUAL_REVIEW,Document 32782/2026 from Print Studio Plus is also attached to claim 21. Check which claim is valid and make sure it is paid only once.
+26,services,150.00,APPROVED,Purchased an online course and a technical book. The purchase is within the 200 EUR limit.
+27,services,100.00,APPROVED,Contract translation services from Serbian to English. The purchase is within the 200 EUR limit.
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, which is over the 30 EUR limit for a meal without a named client."
+29,other,45.00,MANUAL_REVIEW,The business purpose is not clear from the claim or the document. Check what was bought and why it was needed for work.
+30,equipment,530.00,MANUAL_REVIEW,"Purchase of a laptop, software license, and setup services for a new colleague. The total of 530.00 EUR is over the 200 EUR limit. Check that it was needed and agreed in advance."
+31,services,35.00,APPROVED,A day pass for a coworking space in Ljubljana was purchased. The purchase is within the 200 EUR limit.
+32,transport,12.00,APPROVED,Bus ticket from Novi Sad to Belgrade for client meeting. Public transport is always approved.
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride was at 03:10, which is unusual for a business trip. Check the reason for the ride with the employee."
+34,equipment,150.00,APPROVED,A 24-inch Full HD monitor was purchased. The purchase is within the 200 EUR limit.
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. Check that the original purchase was reimbursed and that the refund is deducted.
+36,services,120.00,APPROVED,Workshop room rental for a team workshop. The purchase is within the 200 EUR limit.
+37,transport,59.90,APPROVED,Train ticket from Berlin to Hamburg. Public transport is always approved.
+38,software,12.00,APPROVED,Monthly subscription for CloudNote software. The purchase is within the 200 EUR limit.
+39,transport,30.00,APPROVED,The document is a receipt for a monthly public transport pass. Public transport is always approved.
+40,meal,6.00,APPROVED,"Purchased breakfast items consisting of cheese pastry and yogurt. The meal costs 6.00 EUR, within the 30 EUR limit."
